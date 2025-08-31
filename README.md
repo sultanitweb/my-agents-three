@@ -31,3 +31,20 @@ Summarizer Output: The Internet is a global network connecting billions of devic
 Translator Output: Bonjour, comment allez-vous ? Je m'appelle Sultan !
 
 (summarizer_agent) sultanmedico@penguin:~/summarizer_agent$ # my-agents-three
+
+
+
+A "Summarizer" Agent: This agent will be instructed to take a piece of text and provide a concise summary. This demonstrates how to change an agent's core function.
+
+A "Translator" Agent: This agent will translate text from English to French. This showcases how to give an agent a specific, single-purpose task.
+
+We'll use the same connection.py file you already have, as the underlying API connection remains the same. The changes will all be in main.py.
+
+Step 1: Keep connection.py as it is
+You do not need to make any changes to connection.py. The setup for the Gemini API, model, and config is already perfect for what we're about to do.
+
+Step 2: Modify main.py
+We will create two new agents in main.py and run them with different inputs to see their distinct outputs.
+
+Here's the new content for your main.py:
+
